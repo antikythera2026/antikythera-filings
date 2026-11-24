@@ -679,5 +679,93 @@
     "explorer": "https://blockstream.info/api",
     "merkle_ok": true,
     "block_time_utc": "2026-11-11T17:41:30Z"
+  },
+  "42": {
+    "stamped_utc": "2026-11-12T13:09:22Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-12T14:58:32Z",
+    "height": 975557,
+    "block_hash": "00000000000000000000db4b77b8f6c02d6e45b4d5f004ec7e41be06df2fe6cb",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-12T13:34:17Z"
+  },
+  "43": {
+    "stamped_utc": "2026-11-12T14:32:09Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-12T15:58:53Z",
+    "height": 975566,
+    "block_hash": "00000000000000000000b6d1f862eec448e548dabda48f7f261a98a3d8745af6",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-12T15:07:07Z"
+  },
+  "44": {
+    "stamped_utc": "2026-11-24T12:40:30Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "pending",
+    "waiting_on": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "checked_utc": "2026-11-24T12:40:30Z"
+  },
+  "45": {
+    "stamped_utc": "2026-11-24T12:42:49Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "pending",
+    "waiting_on": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "checked_utc": "2026-11-24T12:42:49Z"
+  },
+  "46": {
+    "stamped_utc": "2026-11-24T12:44:41Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "pending",
+    "waiting_on": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "checked_utc": "2026-11-24T12:44:41Z"
   }
 }

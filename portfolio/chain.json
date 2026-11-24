@@ -326,5 +326,45 @@
     "file": "0041-trade-130631375321.json",
     "effective": "2026-11-11",
     "recorded_utc": "2026-11-11T14:32:55Z"
+  },
+  {
+    "seq": 42,
+    "kind": "order",
+    "hash": "58daa534c59e49af6bf4ad94d2b798f76510ca6505e752f278ba7080582068ea",
+    "file": "0042-order-58daa534c59e.json",
+    "effective": "2026-11-12",
+    "recorded_utc": "2026-11-12T13:09:17Z"
+  },
+  {
+    "seq": 43,
+    "kind": "trade",
+    "hash": "b41ba4f20e8abda454b480d63d173c6c458f94b1e2995f665769ec47cfee8be6",
+    "file": "0043-trade-b41ba4f20e8a.json",
+    "effective": "2026-11-12",
+    "recorded_utc": "2026-11-12T14:32:06Z"
+  },
+  {
+    "seq": 44,
+    "kind": "order",
+    "hash": "5be3b8e9286ed1e84529205ec1a46bb208b066baaf2f8249ec7aab483a8b48e7",
+    "file": "0044-order-5be3b8e9286e.json",
+    "effective": "2026-11-24",
+    "recorded_utc": "2026-11-24T12:40:27Z"
+  },
+  {
+    "seq": 45,
+    "kind": "order",
+    "hash": "2b59ab95ec0ddc25e09ad16107ef73914da9684ef3ff19fdd2b564abdf88ade3",
+    "file": "0045-order-2b59ab95ec0d.json",
+    "effective": "2026-11-24",
+    "recorded_utc": "2026-11-24T12:42:47Z"
+  },
+  {
+    "seq": 46,
+    "kind": "order",
+    "hash": "5eb199392e0e2d58add26f4f165eca826ea87ba8947cc9910dd7d9d96f1a282b",
+    "file": "0046-order-5eb199392e0e.json",
+    "effective": "2026-11-24",
+    "recorded_utc": "2026-11-24T12:44:38Z"
   }
 ]
