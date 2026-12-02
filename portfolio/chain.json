@@ -366,5 +366,101 @@
     "file": "0046-order-5eb199392e0e.json",
     "effective": "2026-11-24",
     "recorded_utc": "2026-11-24T12:44:38Z"
+  },
+  {
+    "seq": 47,
+    "kind": "trade",
+    "hash": "25f36e201f413cc8a15fbe0af01929febed22b8b160d7861b761ed4b6cb830e7",
+    "file": "0047-trade-25f36e201f41.json",
+    "effective": "2026-11-24",
+    "recorded_utc": "2026-11-24T14:32:43Z"
+  },
+  {
+    "seq": 48,
+    "kind": "trade",
+    "hash": "6778f5af93f1321d6ef84542b0dba4bb2d9390b0776d53bb23ff4ff4ec3fb578",
+    "file": "0048-trade-6778f5af93f1.json",
+    "effective": "2026-11-24",
+    "recorded_utc": "2026-11-24T14:32:47Z"
+  },
+  {
+    "seq": 49,
+    "kind": "order",
+    "hash": "966f53818778cb0dc86937508a6f0788158ff45a21a5fffc3bdadf18c34dcd64",
+    "file": "0049-order-966f53818778.json",
+    "effective": "2026-11-25",
+    "recorded_utc": "2026-11-25T14:00:59Z"
+  },
+  {
+    "seq": 50,
+    "kind": "order",
+    "hash": "2d80addeebcd35ebfe5462f7408691fca849fbb35247426863cba5d06ab5f842",
+    "file": "0050-order-2d80addeebcd.json",
+    "effective": "2026-11-26",
+    "recorded_utc": "2026-11-25T14:01:26Z"
+  },
+  {
+    "seq": 51,
+    "kind": "trade",
+    "hash": "d24191d27af19020b0037af48b2e67c0222820ef1fb010fc012d78519613530a",
+    "file": "0051-trade-d24191d27af1.json",
+    "effective": "2026-11-25",
+    "recorded_utc": "2026-11-25T14:31:04Z"
+  },
+  {
+    "seq": 52,
+    "kind": "trade",
+    "hash": "3e5f294bec868b1284fc46d2df032c48bd5826d249fe4089eed84b00ec15352e",
+    "file": "0052-trade-3e5f294bec86.json",
+    "effective": "2026-11-30",
+    "recorded_utc": "2026-11-30T11:28:17Z"
+  },
+  {
+    "seq": 53,
+    "kind": "order",
+    "hash": "fe36506ef299f669436d70e962ecdc2ed435494dc5f0fc82c9119dc8dcb8c79b",
+    "file": "0053-order-fe36506ef299.json",
+    "effective": "2026-11-30",
+    "recorded_utc": "2026-11-30T14:25:03Z"
+  },
+  {
+    "seq": 54,
+    "kind": "trade",
+    "hash": "de3a913ac528568ccfb1e7ddef70a933f0003c811a6f215372785768d2e33fcd",
+    "file": "0054-trade-de3a913ac528.json",
+    "effective": "2026-11-30",
+    "recorded_utc": "2026-11-30T14:39:48Z"
+  },
+  {
+    "seq": 55,
+    "kind": "interest",
+    "hash": "a6ab1c5c542636fdf6b73c1d2c3a1a9cef99f2d7b79fcc9359d413c75eeebda9",
+    "file": "0055-interest-a6ab1c5c5426.json",
+    "effective": "2026-11-30",
+    "recorded_utc": "2026-12-01T22:01:16Z"
+  },
+  {
+    "seq": 56,
+    "kind": "report",
+    "hash": "d34902b733db88dca9085f30af4a22a40d41a0c634c4589b839adc90546127e7",
+    "file": "0056-report-d34902b733db.json",
+    "effective": "2026-12-02",
+    "recorded_utc": "2026-12-01T22:01:18Z"
+  },
+  {
+    "seq": 57,
+    "kind": "trade",
+    "hash": "0dd67db8f67f18c20916321ef1c016c52a4f15c6eee4593a394538a1aadbb1ac",
+    "file": "0057-trade-0dd67db8f67f.json",
+    "effective": "2026-12-02",
+    "recorded_utc": "2026-12-02T03:14:06Z"
+  },
+  {
+    "seq": 58,
+    "kind": "trade",
+    "hash": "39d6e76c75824226cca4ea6f7bbc0e70ccf6fbe7fa272b988e703e1035dd3b5f",
+    "file": "0058-trade-39d6e76c7582.json",
+    "effective": "2026-12-02",
+    "recorded_utc": "2026-12-02T03:15:05Z"
   }
 ]

@@ -723,14 +723,13 @@
       "https://ots.btc.catallaxy.com"
     ],
     "errors": {},
-    "status": "pending",
-    "waiting_on": [
-      "https://alice.btc.calendar.opentimestamps.org",
-      "https://bob.btc.calendar.opentimestamps.org",
-      "https://btc.calendar.catallaxy.com",
-      "https://finney.calendar.eternitywall.com"
-    ],
-    "checked_utc": "2026-11-24T12:40:30Z"
+    "status": "confirmed",
+    "checked_utc": "2026-11-24T13:54:37Z",
+    "height": 977366,
+    "block_hash": "00000000000000000001f07ecd76d78bcb4fdb96344fc7ab11a8184b944304aa",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-24T12:49:44Z"
   },
   "45": {
     "stamped_utc": "2026-11-24T12:42:49Z",
@@ -741,14 +740,13 @@
       "https://ots.btc.catallaxy.com"
     ],
     "errors": {},
-    "status": "pending",
-    "waiting_on": [
-      "https://alice.btc.calendar.opentimestamps.org",
-      "https://bob.btc.calendar.opentimestamps.org",
-      "https://btc.calendar.catallaxy.com",
-      "https://finney.calendar.eternitywall.com"
-    ],
-    "checked_utc": "2026-11-24T12:42:49Z"
+    "status": "confirmed",
+    "checked_utc": "2026-11-24T13:54:41Z",
+    "height": 977366,
+    "block_hash": "00000000000000000001f07ecd76d78bcb4fdb96344fc7ab11a8184b944304aa",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-24T12:49:44Z"
   },
   "46": {
     "stamped_utc": "2026-11-24T12:44:41Z",
@@ -759,13 +757,182 @@
       "https://ots.btc.catallaxy.com"
     ],
     "errors": {},
-    "status": "pending",
-    "waiting_on": [
-      "https://alice.btc.calendar.opentimestamps.org",
-      "https://bob.btc.calendar.opentimestamps.org",
-      "https://btc.calendar.catallaxy.com",
-      "https://finney.calendar.eternitywall.com"
+    "status": "confirmed",
+    "checked_utc": "2026-11-24T13:54:44Z",
+    "height": 977367,
+    "block_hash": "0000000000000000000149815f74ebe24750314def0b78ba173ac3614539fb30",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-24T13:08:34Z"
+  },
+  "47": {
+    "stamped_utc": "2026-11-24T14:32:46Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
     ],
-    "checked_utc": "2026-11-24T12:44:41Z"
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-24T17:26:11Z",
+    "height": 977386,
+    "block_hash": "000000000000000000012db20d79b1eb2a26ab73ead966aacc3ef73f65ec9cf3",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-24T16:15:19Z"
+  },
+  "48": {
+    "stamped_utc": "2026-11-24T14:32:49Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-24T17:26:15Z",
+    "height": 977386,
+    "block_hash": "000000000000000000012db20d79b1eb2a26ab73ead966aacc3ef73f65ec9cf3",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-24T16:15:19Z"
+  },
+  "49": {
+    "stamped_utc": "2026-11-25T14:01:02Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-25T17:01:34Z",
+    "height": 977531,
+    "block_hash": "00000000000000000000ca5441b76e50df821290d0d2e427263c2fab7f59a21b",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-25T15:44:40Z"
+  },
+  "50": {
+    "stamped_utc": "2026-11-25T14:01:29Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-25T17:01:37Z",
+    "height": 977531,
+    "block_hash": "00000000000000000000ca5441b76e50df821290d0d2e427263c2fab7f59a21b",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-25T15:44:40Z"
+  },
+  "51": {
+    "stamped_utc": "2026-11-25T14:31:07Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-25T17:01:41Z",
+    "height": 977531,
+    "block_hash": "00000000000000000000ca5441b76e50df821290d0d2e427263c2fab7f59a21b",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-25T15:44:40Z"
+  },
+  "52": {
+    "stamped_utc": "2026-11-30T11:28:20Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-30T12:52:03Z",
+    "height": 978188,
+    "block_hash": "000000000000000000015e7c9664ee63546aca4bcd7b03bf18d858de57e4b3a4",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-30T11:53:13Z"
+  },
+  "53": {
+    "stamped_utc": "2026-11-30T14:25:06Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-30T16:53:20Z",
+    "height": 978206,
+    "block_hash": "00000000000000000001e956eaeb618d1c39255a747887104e44da097d2cd35c",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-30T15:26:16Z"
+  },
+  "54": {
+    "stamped_utc": "2026-11-30T14:39:52Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-11-30T16:53:24Z",
+    "height": 978206,
+    "block_hash": "00000000000000000001e956eaeb618d1c39255a747887104e44da097d2cd35c",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-11-30T15:26:16Z"
+  },
+  "57": {
+    "stamped_utc": "2026-12-02T03:14:09Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-12-02T04:35:57Z",
+    "height": 978426,
+    "block_hash": "00000000000000000001c8c1c9066e6ba1f0f0a0da54d871fe35cf566211bf91",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-12-02T04:20:27Z"
+  },
+  "58": {
+    "stamped_utc": "2026-12-02T03:15:08Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "confirmed",
+    "checked_utc": "2026-12-02T04:36:01Z",
+    "height": 978426,
+    "block_hash": "00000000000000000001c8c1c9066e6ba1f0f0a0da54d871fe35cf566211bf91",
+    "explorer": "https://blockstream.info/api",
+    "merkle_ok": true,
+    "block_time_utc": "2026-12-02T04:20:27Z"
   }
 }
