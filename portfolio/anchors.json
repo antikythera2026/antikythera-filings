@@ -1070,5 +1070,23 @@
     "explorer": "https://blockstream.info/api",
     "merkle_ok": true,
     "block_time_utc": "2026-12-09T05:17:35Z"
+  },
+  "68": {
+    "stamped_utc": "2026-12-23T03:01:42Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "errors": {},
+    "status": "pending",
+    "waiting_on": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "checked_utc": "2026-12-23T03:01:42Z"
   }
 }
