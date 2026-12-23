@@ -462,5 +462,85 @@
     "file": "0058-trade-39d6e76c7582.json",
     "effective": "2026-12-02",
     "recorded_utc": "2026-12-02T03:15:05Z"
+  },
+  {
+    "seq": 59,
+    "kind": "trade",
+    "hash": "c7b83a471e09be1269da0a4e9e5142c92e1b50a4d75860912d6e0f3770c0c688",
+    "file": "0059-trade-c7b83a471e09.json",
+    "effective": "2026-12-09",
+    "recorded_utc": "2026-12-09T04:09:52Z"
+  },
+  {
+    "seq": 60,
+    "kind": "trade",
+    "hash": "f3091123bd2297432148f8a4e1c15fb16156ba092fbf9b88932bcd4a20e11158",
+    "file": "0060-trade-f3091123bd22.json",
+    "effective": "2026-12-09",
+    "recorded_utc": "2026-12-09T04:10:19Z"
+  },
+  {
+    "seq": 61,
+    "kind": "trade",
+    "hash": "4980b3b0b0c708fa60a5c40d1e9edfefd42f75eaa89b6be1d171689e681d36d9",
+    "file": "0061-trade-4980b3b0b0c7.json",
+    "effective": "2026-12-09",
+    "recorded_utc": "2026-12-09T04:10:53Z"
+  },
+  {
+    "seq": 62,
+    "kind": "trade",
+    "hash": "f1cc97460ca2cb37d3845e043112b4df4f442f1947746b5433fb8f5f4942addb",
+    "file": "0062-trade-f1cc97460ca2.json",
+    "effective": "2026-12-09",
+    "recorded_utc": "2026-12-09T04:11:29Z"
+  },
+  {
+    "seq": 63,
+    "kind": "trade",
+    "hash": "822f0aaa4328cc8fafe832105a77f1e52effa78de4c337a7ca81b5b55624ef8d",
+    "file": "0063-trade-822f0aaa4328.json",
+    "effective": "2026-12-09",
+    "recorded_utc": "2026-12-09T04:11:50Z"
+  },
+  {
+    "seq": 64,
+    "kind": "trade",
+    "hash": "0cf51bc3374205ea8f984a95c57280dee0c928816f57a042605c906976378c43",
+    "file": "0064-trade-0cf51bc33742.json",
+    "effective": "2026-12-09",
+    "recorded_utc": "2026-12-09T04:12:19Z"
+  },
+  {
+    "seq": 65,
+    "kind": "trade",
+    "hash": "4cc0ff8f7ee85abd3e4efdce74dba50f3c021eabcfb96b82310703fec0af2766",
+    "file": "0065-trade-4cc0ff8f7ee8.json",
+    "effective": "2026-12-09",
+    "recorded_utc": "2026-12-09T04:12:59Z"
+  },
+  {
+    "seq": 66,
+    "kind": "trade",
+    "hash": "ca68d51c2970eb2df5c2eba00dba4d534b72df463a4dda993c7be8a34bc7ff3c",
+    "file": "0066-trade-ca68d51c2970.json",
+    "effective": "2026-12-09",
+    "recorded_utc": "2026-12-09T04:13:35Z"
+  },
+  {
+    "seq": 67,
+    "kind": "dividend",
+    "hash": "14a298c3ac4266e99791803e054208ab9102eac29b2dac2d13917b871f9ddd51",
+    "file": "0067-dividend-14a298c3ac42.json",
+    "effective": "2026-12-10",
+    "recorded_utc": "2026-12-09T14:16:42Z"
+  },
+  {
+    "seq": 68,
+    "kind": "dividend",
+    "hash": "6945009f1f7cb8aa39948d94ed488fb4039c0502d6043e030469a1f6863a09bf",
+    "file": "0068-dividend-6945009f1f7c.json",
+    "effective": "2026-12-23",
+    "recorded_utc": "2026-12-23T02:07:52Z"
   }
 ]
